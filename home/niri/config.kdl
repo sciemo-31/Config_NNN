@@ -1,0 +1,101 @@
+// =================================
+// NIRI CONFIGURATION
+// ================================
+
+// Clavier
+input {
+    keyboard {
+      xkb {
+        layout "fr"
+
+      }
+      repeat-delay 600
+      repeat-rate 25
+
+    }
+
+    touchpad {
+      tap
+      natural-scroll
+    }
+
+  }
+
+ 
+// Configuration generale
+prefer-no-csd
+
+spawn-at-startup "noctalia"
+
+// Disposition
+layout {
+  gaps 8
+
+  center-focused-column "never"
+
+  default-column-width {
+    proportion 0.5
+  }
+
+  focus-ring {
+    width 2
+    active-color "#89b4fa"
+    inactive-color "#45475a"
+  }
+
+  border {
+    off
+  }
+}
+
+// Fond d'ecran et shell
+spawn-at-startup "noctalia-shell"
+
+// =================================
+// RACCORCIS
+// =================================
+
+binds {
+    // Terminal
+    Mod+Return { spawn "foot"; }
+
+    // Applications Noctalia
+    Mod+Space { spawn "noctalia+shell" "ipc" "call" "launcher" "toggle"; }
+
+    // Fermer une fenetre
+    Mod+Q { close-window ;}
+
+    // Quitter Niri
+    Mod+Shift+E { quit; }
+
+    // Navigation
+    Mod+Left { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up { focus-window-up; }
+    Mod+Down { focus-window-down; }
+
+    // Deplacement des fenetres
+    Mod+Shift+Left { move-column-left; }
+    Mod+Shift+Right { move-column-right; }
+
+    // Espaces de travail
+    Mod+1 { focus-workspace 1; }
+    Mod+1 { focus-workspace 2; }
+    Mod+1 { focus-workspace 3; }
+    Mod+1 { focus-workspace 4; }
+    Mod+1 { focus-workspace 5; }
+
+    // Deplacer vers un workspace
+    Mod+Shift+1 { move-column-to-workspace 1; }
+    Mod+Shift+1 { move-column-to-workspace 2; }
+    Mod+Shift+1 { move-column-to-workspace 3; }
+    Mod+Shift+1 { move-column-to-workspace 4; }
+
+    // Plein ecran
+    Mod+F { maximize-column;}
+
+    // Capture ecran
+   // Print { spawn "sh" "-c" "grim -g \"$(slurp)" - | swappy -f -";}
+
+}
+
