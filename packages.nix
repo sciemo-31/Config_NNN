@@ -7,6 +7,9 @@
     vim
     wget
     curl
+    alacritty
+    fuzzel
+    xwayland-satellite
     
     # Information systeme
     fastfetch

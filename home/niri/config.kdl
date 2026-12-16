@@ -25,7 +25,7 @@ input {
 // Configuration generale
 prefer-no-csd
 
-spawn-at-startup "noctalia"
+spawn-sh-at-startup "noctalia"
 
 // Disposition
 layout {
@@ -49,7 +49,7 @@ layout {
 }
 
 // Fond d'ecran et shell
-spawn-at-startup "noctalia-shell"
+// spawn-at-startup "noctalia-shell"
 
 // =================================
 // RACCORCIS
@@ -60,7 +60,7 @@ binds {
     Mod+Return { spawn "foot"; }
 
     // Applications Noctalia
-    Mod+Space { spawn "noctalia+shell" "ipc" "call" "launcher" "toggle"; }
+    Mod+Space { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
 
     // Fermer une fenetre
     Mod+Q { close-window ;}
@@ -79,23 +79,24 @@ binds {
     Mod+Shift+Right { move-column-right; }
 
     // Espaces de travail
-    Mod+1 { focus-workspace 1; }
-    Mod+1 { focus-workspace 2; }
-    Mod+1 { focus-workspace 3; }
-    Mod+1 { focus-workspace 4; }
-    Mod+1 { focus-workspace 5; }
+    Mod+ampersand { focus-workspace 1; }
+    Mod+eacute { focus-workspace 2; }
+    Mod+quotedbl { focus-workspace 3; }
+    Mod+apostrophe { focus-workspace 4; }
+    Mod+parenleft { focus-workspace 5; }
 
     // Deplacer vers un workspace
-    Mod+Shift+1 { move-column-to-workspace 1; }
-    Mod+Shift+1 { move-column-to-workspace 2; }
-    Mod+Shift+1 { move-column-to-workspace 3; }
-    Mod+Shift+1 { move-column-to-workspace 4; }
-
+    Mod+Shift+ampersand { move-column-to-workspace 1; }
+    Mod+Shift+eacute { move-column-to-workspace 2; }
+    Mod+Shift+quotedbl { move-column-to-workspace 3; }
+    Mod+Shift+apostrophe { move-column-to-workspace 4; }
+    Mod+Shift+parenleft { move-column-to-workspace 5; }
+    
     // Plein ecran
     Mod+F { maximize-column;}
 
     // Capture ecran
-   // Print { spawn "sh" "-c" "grim -g \"$(slurp)" - | swappy -f -";}
+   // Print { spawn-sh "grim -g \"$(slurp)\" - | swappy -f -"; }
 
 }
 
