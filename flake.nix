@@ -18,7 +18,7 @@
    };
   
    noctalia-community-plugings = {
-     url = "github:noctalia-dev/community-plugings";
+     url = "github:noctalia-dev/community-plugins";
      flake = false;
    };
 
