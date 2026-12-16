@@ -57,7 +57,7 @@
         "type": "github"
       }
     },
-    "noctalia-community-plugings": {
+    "noctalia-community-plugins": {
       "flake": false,
       "locked": {
         "lastModified": 1797289677,
@@ -78,7 +78,7 @@
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
         "noctalia": "noctalia",
-        "noctalia-community-plugings": "noctalia-community-plugings"
+        "noctalia-community-plugins": "noctalia-community-plugins"
       }
     }
   },
