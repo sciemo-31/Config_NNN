@@ -57,11 +57,28 @@
         "type": "github"
       }
     },
+    "noctalia-community-plugings": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797289677,
+        "narHash": "sha256-o+1N9iiTiWh1qGqWlGmn1ZcANs0qJqoZaNqnMZcuw40=",
+        "owner": "noctalia-dev",
+        "repo": "community-plugins",
+        "rev": "a8d4cf374391b3fdab5ab52847b5e5c803447acf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "community-plugins",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
-        "noctalia": "noctalia"
+        "noctalia": "noctalia",
+        "noctalia-community-plugings": "noctalia-community-plugings"
       }
     }
   },

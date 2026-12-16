@@ -17,7 +17,7 @@
 
    };
   
-   noctalia-community-plugings = {
+   noctalia-community-plugins = {
      url = "github:noctalia-dev/community-plugins";
      flake = false;
    };
