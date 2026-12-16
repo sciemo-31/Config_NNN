@@ -16,6 +16,14 @@
      inputs.nixpkgs.follows = "nixpkgs";
 
    };
+  
+   noctalia-community-plugings = {
+     url = "github:noctalia-dev/community-plugings";
+     flake = false;
+   };
+
+
+
   };
 
 

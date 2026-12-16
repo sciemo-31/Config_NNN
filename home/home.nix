@@ -4,6 +4,7 @@
   imports = [
     ./packages.nix
     ./noctalia/settings.nix
+    ./noctalia/plugnoctalia.nix
   ];
 
   home.username = "olivier";
