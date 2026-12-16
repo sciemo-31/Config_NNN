@@ -57,7 +57,7 @@ layout {
 
 binds {
     // Terminal
-    Mod+Return { spawn "foot"; }
+    Mod+T { spawn "foot"; }
 
     // Applications Noctalia
     Mod+Space { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
@@ -94,6 +94,9 @@ binds {
     
     // Plein ecran
     Mod+F { maximize-column;}
+
+    // Affichage des raccourcis niri
+    Mod+Shift+Escape { show-hotkey-overlay; }
 
     // Capture ecran
    // Print { spawn-sh "grim -g \"$(slurp)\" - | swappy -f -"; }
