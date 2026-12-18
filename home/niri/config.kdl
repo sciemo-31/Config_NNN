@@ -57,46 +57,46 @@ layout {
 
 binds {
     // Terminal
-    Mod+T { spawn "foot"; }
+    Mod+T hotkey-overlay-title="Ouvrir un terminal" { spawn "alacritty"; }
 
     // Applications Noctalia
-    Mod+Space { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    Mod+Space hotkey-overlay-title="Ouvrir le lanceur" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
 
     // Fermer une fenetre
-    Mod+Q { close-window ;}
+    Mod+Q hotkey-overlay-title="Fermer la fenêtre"  { close-window ;}
 
     // Quitter Niri
-    Mod+Shift+E { quit; }
+    Mod+Shift+E hotkey-overlay-title="Quitter Niri" { quit; }
 
     // Navigation
-    Mod+Left { focus-column-left; }
-    Mod+Right { focus-column-right; }
-    Mod+Up { focus-window-up; }
-    Mod+Down { focus-window-down; }
+    Mod+Left hotkey-overlay-title="Aller à la fenêtre de gauche" { focus-column-left; }
+    Mod+Right hotkey-overlay-title="Aller à la fenêtre de droite"{ focus-column-right; }
+    Mod+Up hotkey-overlay-title="Aller à la fenêtre du dessus" { focus-window-up; }
+    Mod+Down hotkey-overlay-title="Aller à la fenêtre du dessous" { focus-window-down; }
 
     // Deplacement des fenetres
-    Mod+Shift+Left { move-column-left; }
-    Mod+Shift+Right { move-column-right; }
+    Mod+Shift+Left hotkey-overlay-title="Déplace la fenêtre à gauche" { move-column-left; }
+    Mod+Shift+Right hotkey-overlay-title="Déplace la fenêtre à droite" { move-column-right; }
 
     // Espaces de travail
-    Mod+ampersand { focus-workspace 1; }
-    Mod+eacute { focus-workspace 2; }
-    Mod+quotedbl { focus-workspace 3; }
-    Mod+apostrophe { focus-workspace 4; }
-    Mod+parenleft { focus-workspace 5; }
+    Mod+ampersand hotkey-overlay-title="Afficher l’espace de travail 1" { focus-workspace 1; }
+    Mod+eacute hotkey-overlay-title="Afficher l’espace de travail 2" { focus-workspace 2; }
+    Mod+quotedbl hotkey-overlay-title="Afficher l’espace de travail 3" { focus-workspace 3; }
+    Mod+apostrophe hotkey-overlay-title="Afficher l’espace de travail 4" { focus-workspace 4; }
+    Mod+parenleft hotkey-overlay-title="Afficher l’espace de travail 5" { focus-workspace 5; }
 
     // Deplacer vers un workspace
-    Mod+Shift+ampersand { move-column-to-workspace 1; }
-    Mod+Shift+eacute { move-column-to-workspace 2; }
-    Mod+Shift+quotedbl { move-column-to-workspace 3; }
-    Mod+Shift+apostrophe { move-column-to-workspace 4; }
-    Mod+Shift+parenleft { move-column-to-workspace 5; }
+    Mod+Shift+ampersand hotkey-overlay-title="Déplacer la fenêtre vers l’espace de travail 1" { move-column-to-workspace 1; }
+    Mod+Shift+eacute hotkey-overlay-title="Déplacer la fenêtre vers l’espace de travail 2" { move-column-to-workspace 2; }
+    Mod+Shift+quotedbl hotkey-overlay-title="Déplacer la fenêtre vers l’espace de travail 3" { move-column-to-workspace 3; }
+    Mod+Shift+apostrophe hotkey-overlay-title="Déplacer la fenêtre vers l’espace de travail 4" { move-column-to-workspace 4; }
+    Mod+Shift+parenleft hotkey-overlay-title="Déplacer la fenêtre vers l’espace de travail 5" { move-column-to-workspace 5; }
     
     // Plein ecran
-    Mod+F { maximize-column;}
+    Mod+F hotkey-overlay-title="Agrandir la fenêtre" { maximize-column; }
 
     // Affichage des raccourcis niri
-    Mod+Shift+Escape { show-hotkey-overlay; }
+    Mod+Shift+Escape hotkey-overlay-title="Afficher les raccourcis clavier" { show-hotkey-overlay; }
 
     // Capture ecran
    // Print { spawn-sh "grim -g \"$(slurp)\" - | swappy -f -"; }

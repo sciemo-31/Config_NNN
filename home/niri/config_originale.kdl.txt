@@ -1,0 +1,105 @@
+// =================================
+// NIRI CONFIGURATION
+// ================================
+
+// Clavier
+input {
+    keyboard {
+      xkb {
+        layout "fr"
+
+      }
+      repeat-delay 600
+      repeat-rate 25
+
+    }
+
+    touchpad {
+      tap
+      natural-scroll
+    }
+
+  }
+
+ 
+// Configuration generale
+prefer-no-csd
+
+spawn-sh-at-startup "noctalia"
+
+// Disposition
+layout {
+  gaps 8
+
+  center-focused-column "never"
+
+  default-column-width {
+    proportion 0.5
+  }
+
+  focus-ring {
+    width 2
+    active-color "#89b4fa"
+    inactive-color "#45475a"
+  }
+
+  border {
+    off
+  }
+}
+
+// Fond d'ecran et shell
+// spawn-at-startup "noctalia-shell"
+
+// =================================
+// RACCORCIS
+// =================================
+
+binds {
+    // Terminal
+    Mod+T hotkey-overlay-title="Ouvrir un terminal" { spawn "alacritty"; }
+
+    // Applications Noctalia
+    Mod+Space hotkey-overlay-title="Ouvrir le lanceur" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+
+    // Fermer une fenetre
+    Mod+Q hotkey-overlay-title="Ferme la fenêtre"  { close-window ;}
+
+    // Quitter Niri
+    Mod+Shift+E hotkey-overlay-title="Quitte Niri" { quit; }
+
+    // Navigation
+    Mod+Left hotkey-overlay-title="vers fenêtre a gauche" { focus-column-left; }
+    Mod+Right hotkey-overlay-title="vers fenêtre a droite"{ focus-column-right; }
+    Mod+Up hotkey-overlay-title="vers fenêtre au dessus" { focus-window-up; }
+    Mod+Down hotkey-overlay-title="vers fenêtre en dessous" { focus-window-down; }
+
+    // Deplacement des fenetres
+    Mod+Shift+Left hotkey-overlay-title="Déplace la fenêtre à gauche" { move-column-left; }
+    Mod+Shift+Right hotkey-overlay-title="Déplace la fenêtre à droite" { move-column-right; }
+
+    // Espaces de travail
+    Mod+ampersand { focus-workspace 1; }
+    Mod+eacute { focus-workspace 2; }
+    Mod+quotedbl { focus-workspace 3; }
+    Mod+apostrophe { focus-workspace 4; }
+    Mod+parenleft { focus-workspace 5; }
+
+    // Deplacer vers un workspace
+    Mod+Shift+ampersand { move-column-to-workspace 1; }
+    Mod+Shift+eacute { move-column-to-workspace 2; }
+    Mod+Shift+quotedbl { move-column-to-workspace 3; }
+    Mod+Shift+apostrophe { move-column-to-workspace 4; }
+    Mod+Shift+parenleft { move-column-to-workspace 5; }
+    
+    // Plein ecran
+    Mod+F { maximize-column;}
+
+    // Affichage des raccourcis niri
+    Mod+Shift+Escape { show-hotkey-overlay; }
+
+    // Capture ecran
+   // Print { spawn-sh "grim -g \"$(slurp)\" - | swappy -f -"; }
+
+}
+
