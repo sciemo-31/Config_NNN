@@ -38,7 +38,7 @@
       time_letter_spacing = 2;
       use_24_hour_format = true;
       time_character = ":";
-      };
+      }
      ];
   };
 }
