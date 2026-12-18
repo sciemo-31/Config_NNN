@@ -40,5 +40,5 @@
       time_character = ":";
       };
      ];
-
+  };
 }
