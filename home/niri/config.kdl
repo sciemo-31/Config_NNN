@@ -79,7 +79,7 @@ binds {
     Mod+Shift+Right hotkey-overlay-title="Déplace la fenêtre à droite" { move-column-right; }
 
     // Réduction des fenêtres
-    Mod+Minus hotket-overlay-title="Réduire la fenêtre" { set-column-width "-10%"; }
+    Mod+Minus hotkey-overlay-title="Réduire la fenêtre" { set-column-width "-10%"; }
 
     // Espaces de travail
     Mod+ampersand hotkey-overlay-title="Afficher l’espace de travail 1" { focus-workspace 1; }

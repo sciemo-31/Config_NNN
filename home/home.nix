@@ -26,8 +26,8 @@
   };
 
   # Niri
-  xdg.configFile."niri/config.kdl".source = 
-    ./niri/config.kdl;
+  #xdg.configFile."niri/config.kdl".source = 
+  #  ./niri/config.kdl;
 
   # Polkit agent
   services.polkit-gnome.enable = true;
