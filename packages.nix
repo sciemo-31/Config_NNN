@@ -7,15 +7,9 @@
     vim
     wget
     curl
-    alacritty
     fuzzel
     xwayland-satellite
     
-    # programmes
-    tor-browser
-    libreoffice
-    rustdesk-flutter
-
 
     # Information systeme
     fastfetch

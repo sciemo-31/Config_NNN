@@ -2,7 +2,6 @@
 
 {
   imports = [
-    ./packages.nix
     ./noctalia/settings.nix
     ./noctalia/plugnoctalia.nix
     ./vimrc.nix
@@ -38,11 +37,11 @@
   xdg.userDirs = {
     enable = true;
     createDirectories = true;
-    download = "$HOME/Telechargement";
+    download = "$HOME/Téléchargement";
     documents = "$HOME/Documents";
     music = "$HOME/Musique";
     pictures = "$HOME/Images";
-    videos = "$HOME/Videos";
+    videos = "$HOME/Vidéos";
   };
 
   # GTK

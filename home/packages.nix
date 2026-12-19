@@ -2,12 +2,16 @@
 
 {
   home.packages = with pkgs; [
+  # programmes
+  tor-browser
+  libreoffice
+  rustdesk-flutter
 
   # Navigateur
   firefox
 
   # Terminal
-  foot
+  alacritty
 
   # Gestionnaire de fichiers
   nautilus
