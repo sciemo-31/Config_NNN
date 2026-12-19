@@ -6,6 +6,7 @@
     ./noctalia/plugnoctalia.nix
     ./vimrc.nix
     ./bashrc.nix
+    ./packages.nix
   ];
 
   home.username = "olivier";
