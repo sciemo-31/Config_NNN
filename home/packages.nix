@@ -1,6 +1,17 @@
-{ pkgs, ... }:
+{ inputs,  pkgs, ... }:
 
 {
+  imports = [ inputs.luciole.homeModules.defaut ];
+
+  programs.luciole.enable = true;
+
+  # Gestionnaire de fichiers par défaut
+  xdg.mimeApps = {
+    enable = true;
+    defaultApplications."inode/directory" = "luciole.desktop";
+  };
+
+
   home.packages = with pkgs; [
   # programmes
   tor-browser
@@ -16,7 +27,7 @@
   alacritty
 
   # Gestionnaire de fichiers
-  nautilus
+  # nautilus
 
   # Theme et icones
   adwaita-icon-theme

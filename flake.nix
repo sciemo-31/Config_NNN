@@ -22,7 +22,7 @@
      flake = false;
    };
 
-
+   luciole.url = "github:noctalia-dev/luciole";
 
   };
 
