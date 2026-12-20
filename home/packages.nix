@@ -6,6 +6,8 @@
   tor-browser
   libreoffice
   rustdesk-flutter
+  vlc
+  gimp-with-plugins
 
   # Navigateur
   firefox
