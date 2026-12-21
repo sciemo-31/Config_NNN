@@ -47,6 +47,7 @@
   # Commandes terminale
   glib
   gsettings-desktop-schemas
+  dconf
 
   ];
 }
