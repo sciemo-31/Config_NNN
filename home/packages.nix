@@ -44,5 +44,8 @@
   # Reseau
   networkmanagerapplet
 
+  # Commandes terminale
+  glib
+
   ];
 }
