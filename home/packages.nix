@@ -34,6 +34,7 @@
 
   # Outils
   tree
+  espanso-wayland
 
   # Developpement
   # python3

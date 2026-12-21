@@ -161,6 +161,20 @@
   # List services that you want to enable:
 
   services.gvfs.enable = true;
+
+  systemd.services.rustdesk = {
+  description = "RustDesk Service";
+  after = [ "network-online.target" "display-manager.service" ];
+  wants = [ "network-online.target" ];
+  wantedBy = [ "graphical.target" ];
+  serviceConfig = {
+    Type = "simple";
+    ExecStart = "${pkgs.rustdesk-flutter}/bin/rustdesk --service";
+    Restart = "always";
+    RestartSec = "5";
+  };
+};
+
   
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
