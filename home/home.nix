@@ -57,8 +57,16 @@
     iconTheme = {
      # name = "Adwaita";
      # package = pkgs.adwaita-icon-theme;
-     name = "Slot-Arts-Darks-Icons";
+     name = "Slot-Ars-Dark-Icons";
     };
+
+    gtk3.extraConfig = {
+      gtk-icon-theme-name = "Slot-Ars-Dark-Icons";
+    };
+
+    gtk4.extraConfig = {
+      gtk4-icon-theme-name = "Slot-Ars-Dark-Icons";
+    };  
 
     cursorTheme = {
       name = "Adwaita";
