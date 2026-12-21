@@ -57,7 +57,7 @@
     iconTheme = {
      # name = "Adwaita";
      # package = pkgs.adwaita-icon-theme;
-     name = "Slot-Arts-Darks-Icons"
+     name = "Slot-Arts-Darks-Icons";
     };
 
     cursorTheme = {
