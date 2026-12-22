@@ -97,16 +97,16 @@
   programs.niri.enable = true;
 
   # Gestionnaire de connexion
-  services.greetd = {
-    enable = true;
+  #services.greetd = {
+   # enable = true;
 
-    settings = {
-      default_session = {
-        command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd niri-session";
-        user = "greeter";
-      };
-    };
-  };
+    #settings = {
+     # default_session = {
+      #  command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd niri-session";
+       # user = "greeter";
+     # };
+   # };
+ # };
 
   # Wayland et portails
   xdg.portal = {
