@@ -19,6 +19,7 @@
   rustdesk-flutter
   vlc
   gimp-with-plugins
+  zathura #lecteur pdf
 
   # Navigateur
   firefox
