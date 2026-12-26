@@ -38,7 +38,7 @@
   espanso-wayland
 
   # Developpement
-  # python3
+  python315
 
   # Capture d'ecran
   #grim ou slurp ou swappy
@@ -50,6 +50,7 @@
   glib
   gsettings-desktop-schemas
   dconf
+  croc
 
   ];
 }
