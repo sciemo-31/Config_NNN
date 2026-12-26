@@ -25,5 +25,9 @@
     # Reseau
     networkmanagerapplet
 
+    # Outils utiles pour diagnostiquer et gérer les sorties audio
+    pavucontrol # interface graphique de contrôle du volume
+    alsa-utils # Outils en ligne de commande (alsamixer, aplay)
+
   ];
 }

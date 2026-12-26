@@ -7,6 +7,7 @@
     ./vimrc.nix
     ./bashrc.nix
     ./packages.nix
+    ./zathura.nix
   ];
 
   home.username = "olivier";
