@@ -5,7 +5,7 @@
   # Déjà installé dans configuration.nix
   #home.packages = with pkgs; [
   #  wl-clipboard
-  ];
+  #];
 
   programs.zathura = {
     enable = true;
