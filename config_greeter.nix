@@ -30,7 +30,7 @@
         wallpaper = {
           path = "${./wallpaper/nebuleuse.jpg}";
           fill_mode = "crop";
-          blur = 0.25;#valeur entre 0 (net) et 1 (flou Max)
+          blur = 0.15;#valeur entre 0 (net) et 1 (flou Max)
           tint = 0.35;
         };
       };
