@@ -10,7 +10,7 @@
       ./hardware-configuration.nix
       ./packages.nix
       ./config_greeter.nix
-      ./maj_auto.nix
+      ./maj-auto.nix
       
     ];
 
