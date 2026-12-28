@@ -26,6 +26,7 @@
 
   # Terminal
   alacritty
+  tmux
 
   # Gestionnaire de fichiers
   # nautilus
