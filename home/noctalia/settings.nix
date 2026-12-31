@@ -12,13 +12,18 @@
       # Theme
       theme = {
         mode = "dark";
-        sourcce = "builtin";
+        source = "builtin";
         builtin = "Catppuccin";
       };
 
       # fond d' ecran
       wallpaper = {
         enabled = true;
+      };
+
+      # Workspaces
+      widget.workspaces = {
+        hide_when_empty = true;
       };
     };
   };
