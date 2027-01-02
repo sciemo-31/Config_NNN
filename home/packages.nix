@@ -43,6 +43,7 @@
 
   # Capture d'ecran
   #grim ou slurp ou swappy
+  satty
 
   # Reseau
   networkmanagerapplet
